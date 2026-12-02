@@ -78,6 +78,7 @@ local result = StatModifier.new({
 	Attack = { base = 100, max = 200 },
 })
 
+--no duration make it remain inf!
 result:Apply("A", { { stat = "Attack", kind = "Add", value = 20 } })
 result:Apply("B", { { stat = "Attack", kind = "Add", value = 30 } })
 result:Apply("C", { { stat = "Attack", kind = "Mul", value = 1.5 } })
