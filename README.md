@@ -23,9 +23,7 @@ It supports additive and multiplicative modifiers, priority-based overrides, min
 
 Once this repository is published as a Wally package, add the package to `wally.toml` using the package owner's Wally name:
 
-### rbxm file
 
-get rbxm from [rbxm](StatModifier.rbxm)
 
 ```toml
 [dependencies]
@@ -35,6 +33,10 @@ StatModifier = "nahidwinbread/stat-modifier@0.1.0"
 ```bash
 wally install
 ```
+
+### rbxm file
+
+get rbxm from [rbxm](StatModifier.rbxm)
 
 ## Quick Start
 
