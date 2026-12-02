@@ -1,6 +1,6 @@
-# StatModifire
+# StatModifier
 
-StatModifire is a lightweight, dependency-free stat management library for Roblox projects written in Luau.
+StatModifier is a lightweight, dependency-free stat management library for Roblox projects written in Luau.
 
 It supports additive and multiplicative modifiers, priority-based overrides, minimum and maximum limits, tags, timed sources, pause/resume behavior, and change events.
 
@@ -19,25 +19,13 @@ It supports additive and multiplicative modifiers, priority-based overrides, min
 
 ## Installation
 
-### Rojo
-
-Map `src/shared/StatModifire` to a location in `ReplicatedStorage`, such as `ReplicatedStorage.Packages.StatModifire`.
-
-```lua
-local StatModifire = require(
-	game:GetService("ReplicatedStorage").Packages.StatModifire
-)
-```
-
-Adjust the path if you use a different package location.
-
 ### Wally
 
 Once this repository is published as a Wally package, add the package to `wally.toml` using the package owner's Wally name:
 
 ```toml
 [dependencies]
-StatModifire = "owner/statmodifire@<version>"
+StatModifier = "nahidwinbread/stat-modifier@0.1.0"
 ```
 
 Replace `owner` and `<version>` with the published package values, then run:
@@ -50,9 +38,9 @@ wally install
 
 ```lua
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local StatModifire = require(ReplicatedStorage.Packages.StatModifire)
+local StatModifier = require(ReplicatedStorage.Packages.StatModifier)
 
-local stats = StatModifire.new({
+local stats = StatModifier.new({
 	Attack = { base = 10, min = 0, max = 999 },
 	WalkSpeed = 16,
 })
@@ -88,7 +76,7 @@ Override winners are resolved by the highest `priority`. If priorities are equal
 
 ```lua
 -- (100 + 20 + 30) * 1.5 * 1.2 = 270
-local result = StatModifire.new({
+local result = StatModifier.new({
 	Attack = { base = 100, max = 200 },
 })
 
@@ -107,13 +95,13 @@ print(result:Get("Attack")) -- 200 (clamped)
 ### Constructor
 
 ```lua
-StatModifire.new(configs)
+StatModifier.new(configs)
 ```
 
 Each config is either a number or a table:
 
 ```lua
-local stats = StatModifire.new({
+local stats = StatModifier.new({
 	Health = { base = 100, min = 0, max = 100 },
 	Attack = 10,
 })

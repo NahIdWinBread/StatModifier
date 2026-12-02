@@ -1,11 +1,12 @@
 [package]
-name = "your-github-username/my-package"
-description = "パッケージの説明文"
+name = "nahidwinbread/stat-modifier"
+description = "A simple stat modifire class"
 version = "0.1.0"
 license = "MIT"
-authors = ["Your Name"]
-registry = "https://github.com"
+authors = ["NahIdWinBread"]
+registry = "https://github.com/upliftgames/wally-index"
+repository = "https://github.com/NahIdWinBread/StatModifier"
 realm = "shared"
-exclude = ["tests/**", "dev.project.json", ".github/**", "StatModifire.md"]
+exclude = ["tests/**", "dev.project.json", ".github/**", "StatModifier.md"]
 
 [dependencies]

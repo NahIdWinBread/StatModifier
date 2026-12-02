@@ -4,17 +4,14 @@
 		"$className": "DataModel",
 		"ReplicatedStorage": {
 			"$className": "ReplicatedStorage",
-			"StatContainer": {
-				"$path": "src/shared/StatContainer"
+			"StatModifier": {
+				"$path": "src"
 			}
 		},
 		"ServerScriptService": {
 			"$className": "ServerScriptService",
 			"Tests": {
 				"$path": "tests"
-			},
-			"RunTests": {
-				"$path": "scripts/run-tests.server.luau"
 			}
 		}
 	}
