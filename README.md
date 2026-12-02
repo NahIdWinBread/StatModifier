@@ -36,7 +36,7 @@ wally install
 
 ### rbxm file
 
-get rbxm from [rbxm](StatModifier.rbxm)
+get rbxm from [this repository](StatModifier.rbxm)
 
 ## Quick Start
 
