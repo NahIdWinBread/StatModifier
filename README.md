@@ -28,8 +28,6 @@ Once this repository is published as a Wally package, add the package to `wally.
 StatModifier = "nahidwinbread/stat-modifier@0.1.0"
 ```
 
-Replace `owner` and `<version>` with the published package values, then run:
-
 ```bash
 wally install
 ```
