@@ -1,0 +1,21 @@
+{
+	"name": "StatModifierTests",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"StatContainer": {
+				"$path": "src/shared/StatContainer"
+			}
+		},
+		"ServerScriptService": {
+			"$className": "ServerScriptService",
+			"Tests": {
+				"$path": "tests"
+			},
+			"RunTests": {
+				"$path": "scripts/run-tests.server.luau"
+			}
+		}
+	}
+}

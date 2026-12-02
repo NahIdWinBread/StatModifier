@@ -1,0 +1,11 @@
+[package]
+name = "your-github-username/my-package"
+description = "パッケージの説明文"
+version = "0.1.0"
+license = "MIT"
+authors = ["Your Name"]
+registry = "https://github.com"
+realm = "shared"
+exclude = ["tests/**", "dev.project.json", ".github/**", "StatModifire.md"]
+
+[dependencies]

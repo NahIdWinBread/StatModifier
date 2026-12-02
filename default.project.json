@@ -1,0 +1,6 @@
+{
+  "name": "MyPackage",
+  "tree": {
+    "$path": "src"
+  }
+}

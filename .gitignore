@@ -1,0 +1,13 @@
+# Project place file
+/StatModifier.rbxlx
+/StatModifierTests.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+# Wally dependencies
+/Packages/
+/DevPackages/
+
+sourcemap.json
