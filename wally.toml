@@ -1,7 +1,7 @@
 [package]
 name = "nahidwinbread/stat-modifier"
 description = "A simple stat modifire class"
-version = "0.1.0"
+version = "0.1.1"
 license = "MIT"
 authors = ["NahIdWinBread"]
 registry = "https://github.com/upliftgames/wally-index"

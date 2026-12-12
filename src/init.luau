@@ -1,7 +1,9 @@
 --!strict
 
 local Types = require(script.Types)
-local Signal = require(script.Parent.signalplus)
+local Packages = script:FindFirstChild("Packages") or script.Parent
+local Signal = require(Packages.signalplus)
+
 local Calculator = require(script.Calculator)
 local Scheduler = require(script.Scheduler)
 

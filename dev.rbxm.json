@@ -1,9 +1,0 @@
-{
-  "name": "StatModifier",
-  "tree": {
-    "$className": "Folder",
-    "Scripts": {
-      "$path": "src"
-    }
-  }
-}

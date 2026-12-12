@@ -1,6 +1,24 @@
 {
-  "name": "StatModifier",
-  "tree": {
-    "$path": "src"
-  }
+	"name": "StatModifierTests",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"StatModifier": {
+				"$path": "src"
+			},
+			"signalplus": {
+				"$path": "Packages/signalplus.lua"
+			},
+			"_Index": {
+				"$path": "Packages/_Index"
+			}
+		},
+		"ServerScriptService": {
+			"$className": "ServerScriptService",
+			"Tests": {
+				"$path": "tests"
+			}
+		}
+	}
 }

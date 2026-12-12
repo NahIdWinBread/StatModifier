@@ -1,0 +1,9 @@
+{
+  "name": "StatModifier@0.1.1",
+  "tree": {
+    "$path": "src",
+    "Packages": {
+      "$path": "Packages"
+    }
+  }
+}
