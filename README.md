@@ -27,7 +27,7 @@ Add the package to `wally.toml`
 
 ```toml
 [dependencies]
-StatModifier = "nahidwinbread/stat-modifier@0.1.1"
+StatModifier = "nahidwinbread/stat-modifier@0.1.２"
 ```
 
 ```bash
