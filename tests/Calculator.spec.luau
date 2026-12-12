@@ -1,4 +1,4 @@
-local statContainer = game:GetService("ReplicatedStorage"):WaitForChild("StatContainer")
+local statContainer = game:GetService("ReplicatedStorage"):WaitForChild("StatModifier")
 local Calculator = require(statContainer:WaitForChild("Calculator"))
 
 local result = Calculator.compute(10, nil, nil, {

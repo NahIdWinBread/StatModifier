@@ -1,4 +1,4 @@
-local statContainer = game:GetService("ReplicatedStorage"):WaitForChild("StatContainer")
+local statContainer = game:GetService("ReplicatedStorage"):WaitForChild("StatModifier")
 local Scheduler = require(statContainer:WaitForChild("Scheduler"))
 
 local callbacks = {}

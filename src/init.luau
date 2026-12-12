@@ -1,7 +1,7 @@
 --!strict
 
 local Types = require(script.Types)
-local Signal = require(script.Signal)
+local Signal = require(script.Parent.signalplus)
 local Calculator = require(script.Calculator)
 local Scheduler = require(script.Scheduler)
 
@@ -368,9 +368,9 @@ function StatContainer.new(configs: { [string]: StatConfig }): StatContainer
 		_eventQueue = {},
 		_dispatching = false,
 		_destroyed = false,
-		Changed = Signal.new(),
-		Applied = Signal.new(),
-		Removed = Signal.new(),
+		Changed = Signal(),
+		Applied = Signal(),
+		Removed = Signal(),
 	}, ContainerMethods) :: any
 	return container
 end

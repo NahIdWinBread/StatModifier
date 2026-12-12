@@ -36,12 +36,14 @@ export type CalcResult = {
 }
 
 export type Connection = {
+	Connected: boolean?,
 	Disconnect: (self: Connection) -> (),
 }
 
 export type Event<T...> = {
 	Connect: (self: Event<T...>, callback: (T...) -> ()) -> Connection,
 	Once: (self: Event<T...>, callback: (T...) -> ()) -> Connection,
+	Wait: (self: Event<T...>) -> T...,
 }
 
 export type StatContainer = {

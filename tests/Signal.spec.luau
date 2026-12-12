@@ -1,22 +1,24 @@
-local statContainer = game:GetService("ReplicatedStorage"):WaitForChild("StatContainer")
-local Signal = require(statContainer:WaitForChild("Signal"))
+local statModifier = game:GetService("ReplicatedStorage"):WaitForChild("StatModifier")
+local StatContainer = require(statModifier)
 
-local signal = Signal.new()
-local receivedValue = nil
-signal:Connect(function(value)
-	receivedValue = value
+local stats = StatContainer.new({ Attack = 10 })
+
+local received = nil
+stats.Changed:Connect(function(stat, newValue, oldValue)
+	received = { stat, newValue, oldValue }
 end)
-signal:Fire("native Luau")
-assert(receivedValue == "native Luau", "Fire should pass arguments to listeners")
+stats:Apply("Test", { { stat = "Attack", kind = "Add", value = 5 } })
+assert(received ~= nil, "Changed should fire when a stat value changes")
+assert(received[1] == "Attack" and received[2] == 15 and received[3] == 10, "Changed should pass stat, new value, and old value")
 
 local onceCount = 0
-signal:Once(function()
+stats.Changed:Once(function()
 	onceCount += 1
 end)
-signal:Fire()
-signal:Fire()
+stats:Remove("Test")
+stats:Apply("Test", { { stat = "Attack", kind = "Add", value = 1 } })
 assert(onceCount == 1, "Once listeners should only fire once")
 
-signal:Destroy()
+stats:Destroy()
 print("Signal.spec passed")
 return true
