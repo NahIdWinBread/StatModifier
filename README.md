@@ -1,6 +1,6 @@
 # StatModifier
 
-StatModifier is a lightweight, dependency-free stat management library for Roblox projects written in Luau.
+StatModifier is a lightweight stat management library for Roblox projects written in Luau. Its `Changed`, `Applied`, and `Removed` events are [SignalPlus](https://github.com/AlexanderLindholt/SignalPlus) signals, installed as a Wally dependency.
 
 It supports additive and multiplicative modifiers, priority-based overrides, minimum and maximum limits, tags, timed sources, pause/resume behavior, and change events.
 
@@ -190,6 +190,7 @@ Invalid values and unknown stats raise a Luau error. Invalid input includes:
 The test files use Luau `assert` checks and the repository's local test configuration.
 
 ```bash
+wally install
 rojo build dev.project.json -o StatModifierTests.rbxlx
 ```
 

@@ -6,6 +6,12 @@
 			"$className": "ReplicatedStorage",
 			"StatModifier": {
 				"$path": "src"
+			},
+			"signalplus": {
+				"$path": "Packages/signalplus.lua"
+			},
+			"_Index": {
+				"$path": "Packages/_Index"
 			}
 		},
 		"ServerScriptService": {
