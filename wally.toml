@@ -10,3 +10,4 @@ realm = "shared"
 exclude = ["tests/**", "dev.project.json", ".github/**", "StatModifier.md"]
 
 [dependencies]
+signalplus = "alexanderlindholt/signalplus@3.7.2"
